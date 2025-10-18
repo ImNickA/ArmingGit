@@ -1,0 +1,276 @@
+Removed Member From Class: ClassName=Microcontroller_P Member=C1B
+Removed Member From Class: ClassName=Microcontroller_S Member=C2A
+Removed Member From Class: ClassName=Microcontroller_P Member=C3B
+Removed Member From Class: ClassName=Microcontroller_S Member=C4A
+Removed Member From Class: ClassName=Microcontroller_S Member=C5A
+Removed Member From Class: ClassName=Microcontroller_S Member=C6A
+Removed Member From Class: ClassName=Microcontroller_P Member=C7B
+Removed Member From Class: ClassName=Microcontroller_S Member=C8A
+Removed Member From Class: ClassName=Microcontroller_P Member=C9B
+Removed Member From Class: ClassName=Microcontroller_P Member=C10B
+Removed Member From Class: ClassName=Microcontroller_P Member=C11B
+Removed Member From Class: ClassName=U_Output Stages_S2 Member=D1A
+Removed Member From Class: ClassName=U_Output Stages_S1 Member=D1B
+Removed Member From Class: ClassName=Microcontroller_S Member=D8A
+Removed Member From Class: ClassName=U_Output Stages_S2 Member=J1A
+Removed Member From Class: ClassName=U_Output Stages_S1 Member=J1B
+Removed Member From Class: ClassName=U_Output Stages_S2 Member=J3A
+Removed Member From Class: ClassName=U_Output Stages_P2 Member=J3C
+Removed Member From Class: ClassName=Microcontroller_S Member=J7A
+Removed Member From Class: ClassName=Microcontroller_P Member=J8B
+Removed Member From Class: ClassName=Microcontroller_S Member=LED1A
+Removed Member From Class: ClassName=U_Output Stages_S2 Member=LED2A
+Removed Member From Class: ClassName=U_Output Stages_S1 Member=LED2B
+Removed Member From Class: ClassName=U_Output Stages_S2 Member=Q1A
+Removed Member From Class: ClassName=U_Output Stages_S1 Member=Q1B
+Removed Member From Class: ClassName=Microcontroller_P Member=Q2B
+Removed Member From Class: ClassName=U_Output Stages_S2 Member=Q3A
+Removed Member From Class: ClassName=U_Output Stages_S1 Member=Q3B
+Removed Member From Class: ClassName=Microcontroller_S Member=Q4A
+Removed Member From Class: ClassName=Microcontroller_P Member=Q5B
+Removed Member From Class: ClassName=U_Output Stages_P2 Member=R1C
+Removed Member From Class: ClassName=U_Output Stages_P1 Member=R1D
+Removed Member From Class: ClassName=U_Output Stages_S2 Member=R3A
+Removed Member From Class: ClassName=U_Output Stages_P2 Member=R3C
+Removed Member From Class: ClassName=U_Output Stages_P2 Member=R6C
+Removed Member From Class: ClassName=U_Output Stages_P1 Member=R6D
+Removed Member From Class: ClassName=U_Output Stages_S2 Member=R7A
+Removed Member From Class: ClassName=U_Output Stages_S1 Member=R7B
+Removed Member From Class: ClassName=U_Output Stages_S2 Member=R10A
+Removed Member From Class: ClassName=U_Output Stages_S1 Member=R10B
+Removed Member From Class: ClassName=Microcontroller_P Member=R13B
+Removed Member From Class: ClassName=Microcontroller_S Member=R14A
+Removed Member From Class: ClassName=Microcontroller_P Member=R15B
+Removed Member From Class: ClassName=U_Output Stages_S2 Member=R22A
+Removed Member From Class: ClassName=U_Output Stages_P2 Member=R22C
+Removed Member From Class: ClassName=Microcontroller_P Member=R37B
+Removed Member From Class: ClassName=Microcontroller_S Member=SB1A
+Removed Member From Class: ClassName=Microcontroller_S Member=SB2A
+Removed Member From Class: ClassName=Microcontroller_S Member=SB3A
+Removed Member From Class: ClassName=Microcontroller_S Member=SB4A
+Removed Member From Class: ClassName=Microcontroller_S Member=SW1A
+Removed Member From Class: ClassName=Microcontroller_S Member=SW2A
+Removed Member From Class: ClassName=Microcontroller_S Member=TP1A
+Removed Member From Class: ClassName=Microcontroller_P Member=TP2B
+Removed Member From Class: ClassName=Microcontroller_P Member=TP3B
+Removed Member From Class: ClassName=Microcontroller_S Member=TP4A
+Removed Member From Class: ClassName=Microcontroller_S Member=TP5A
+Removed Member From Class: ClassName=Microcontroller_S Member=TP6A
+Removed Member From Class: ClassName=Microcontroller_P Member=TP7B
+Removed Member From Class: ClassName=Microcontroller_P Member=TP8B
+Removed Member From Class: ClassName=Microcontroller_P Member=TP9B
+Removed Member From Class: ClassName=Microcontroller_P Member=TP10B
+Removed Member From Class: ClassName=Microcontroller_P Member=TP11B
+Removed Member From Class: ClassName=Microcontroller_S Member=U1A
+Removed Member From Class: ClassName=Microcontroller_S Member=U2A
+Removed Member From Class: ClassName=Microcontroller_S Member=U6A
+Removed Member From Class: ClassName=Secondary Power Domain Member=NetD1A_1
+Removed Member From Class: ClassName=Primary Power Domain Member=NetD1C_1
+Removed Member From Class: ClassName=Primary Power Domain Member=NetD1C_2
+Removed Member From Class: ClassName=Secondary Power Domain Member=NetD1C_2
+Removed Member From Class: ClassName=Secondary Power Domain Member=NetD1D_2
+Removed Member From Class: ClassName=Primary Power Domain Member=NetJ3C_1
+Removed Member From Class: ClassName=Primary Power Domain Member=NetJ3D_1
+Removed Member From Class: ClassName=Secondary Power Domain Member=NetLED2A_2
+Removed Member From Class: ClassName=Primary Power Domain Member=NetLED2C_2
+Removed Member From Class: ClassName=Secondary Power Domain Member=NetQ1A_1
+Removed Member From Class: ClassName=Secondary Power Domain Member=NetQ1B_1
+Removed Member From Class: ClassName=Secondary Power Domain Member=NetQ3A_3
+Removed Member From Class: ClassName=Primary Power Domain Member=NetQ3B_1
+Removed Member From Class: ClassName=Secondary Power Domain Member=NetQ3B_1
+Removed Member From Class: ClassName=Secondary Power Domain Member=NetQ3B_3
+Removed Member From Class: ClassName=Secondary Power Domain Member=NetQ3D_1
+Removed Member From Class: ClassName=Primary Power Domain Member=NetR6B_1
+Removed Member From Class: ClassName=Secondary Power Domain Member=NetR6B_1
+Removed Member From Class: ClassName=Secondary Power Domain Member=NetR6D_1
+Added Component: Designator=IC1A(SOIC127P1032X265-16N)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = "ADM2463EBRWZ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/adm2463ebrwz/analog-devices?region=nac"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://www.analog.com/media/en/technical-documentation/data-sheets/adm2461e_adm2463e.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "2.65mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Analog Devices"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "ADM2463EBRWZ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "584-ADM2463EBRWZ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Analog-Devices/ADM2463EBRWZ?qs=GBLSl2Akirt8AylNhtgjyg%3D%3D"; VariantName = "[No Variations]"
+Added Component: Designator=IC1B(SOIC127P1032X265-16N)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = "ADM2463EBRWZ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/adm2463ebrwz/analog-devices?region=nac"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://www.analog.com/media/en/technical-documentation/data-sheets/adm2461e_adm2463e.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "2.65mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Analog Devices"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "ADM2463EBRWZ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "584-ADM2463EBRWZ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Analog-Devices/ADM2463EBRWZ?qs=GBLSl2Akirt8AylNhtgjyg%3D%3D"; VariantName = "[No Variations]"
+Add component: Footprint Not Found RESC1608X06L
+Add component: Footprint Not Found RESC1608X06L
+Add component: Footprint Not Found RESC1608X06L
+Add component: Footprint Not Found RESC1608X06L
+Add component: Footprint Not Found RESC1608X06L
+Add component: Footprint Not Found RESC1608X06L
+Add component: Footprint Not Found RESC1608X06L
+Add component: Footprint Not Found RESC1608X06L
+Add component: Footprint Not Found RESC1608X06L
+Add component: Footprint Not Found RESC1608X06L
+Added Pin To Net: NetName=NetD1D_2 Pin=D1C-2
+Added Pin To Net: NetName=NetD1D_2 Pin=D8B-1
+Added Pin To Net: NetName=3V3A Pin=IC1A-1
+Added Pin To Net: NetName=GNDA Pin=IC1A-2
+Added Pin To Net: NetName=NetIC1A_3 Pin=IC1A-3
+Added Pin To Net: NetName=GNDA Pin=IC1A-4
+Added Pin To Net: NetName=3V3A Pin=IC1A-5
+Added Pin To Net: NetName=NetIC1A_6 Pin=IC1A-6
+Added Pin To Net: NetName=GNDA Pin=IC1A-7
+Added Pin To Net: NetName=GNDA Pin=IC1A-8
+Added Pin To Net: NetName=ISO_GNDA Pin=IC1A-9
+Added Pin To Net: NetName=ISO_GNDA Pin=IC1A-10
+Added Pin To Net: NetName=NetIC1A_11 Pin=IC1A-11
+Added Pin To Net: NetName=NetIC1A_12 Pin=IC1A-12
+Added Pin To Net: NetName=NetIC1A_13 Pin=IC1A-13
+Added Pin To Net: NetName=NetIC1A_14 Pin=IC1A-14
+Added Pin To Net: NetName=ISO_GNDA Pin=IC1A-15
+Added Pin To Net: NetName=ISO_5VA Pin=IC1A-16
+Added Pin To Net: NetName=3V3B Pin=IC1B-1
+Added Pin To Net: NetName=GNDA Pin=IC1B-2
+Added Pin To Net: NetName=NetIC1B_3 Pin=IC1B-3
+Added Pin To Net: NetName=GNDA Pin=IC1B-4
+Added Pin To Net: NetName=3V3B Pin=IC1B-5
+Added Pin To Net: NetName=NetIC1B_6 Pin=IC1B-6
+Added Pin To Net: NetName=GNDA Pin=IC1B-7
+Added Pin To Net: NetName=GNDA Pin=IC1B-8
+Added Pin To Net: NetName=ISO_GNDA Pin=IC1B-9
+Added Pin To Net: NetName=ISO_GNDA Pin=IC1B-10
+Added Pin To Net: NetName=NetIC1A_11 Pin=IC1B-11
+Added Pin To Net: NetName=NetIC1A_12 Pin=IC1B-12
+Added Pin To Net: NetName=NetIC1A_13 Pin=IC1B-13
+Added Pin To Net: NetName=NetIC1A_14 Pin=IC1B-14
+Added Pin To Net: NetName=ISO_GNDA Pin=IC1B-15
+Added Pin To Net: NetName=ISO_5VA Pin=IC1B-16
+Added Pin To Net: NetName=NetD1D_2 Pin=Q1C-2
+Added Pin To Net: NetName=NetQ3D_1 Pin=Q3C-1
+Added Pin To Net: NetName=NetD1D_2 Pin=R1C-1
+Added Pin To Net: NetName=NetQ3D_1 Pin=R3C-2
+Added Pin To Net: NetName=NetR6D_1 Pin=R6C-1
+Added Pin To Net: NetName=NetD1D_2 Pin=R6C-2
+Added Pin To Net: NetName=NetR6D_1 Pin=R7C-2
+Add Pin To Net: Unknown Pin: Pin R8A-1
+Add Pin To Net: Unknown Pin: Pin R8A-2
+Add Pin To Net: Unknown Pin: Pin R8B-1
+Add Pin To Net: Unknown Pin: Pin R8B-2
+Add Pin To Net: Unknown Pin: Pin R9A-1
+Add Pin To Net: Unknown Pin: Pin R9A-2
+Add Pin To Net: Unknown Pin: Pin R9B-1
+Add Pin To Net: Unknown Pin: Pin R9B-2
+Add Pin To Net: Unknown Pin: Pin R16A-1
+Add Pin To Net: Unknown Pin: Pin R16A-2
+Add Pin To Net: Unknown Pin: Pin R16B-1
+Add Pin To Net: Unknown Pin: Pin R16B-2
+Add Pin To Net: Unknown Pin: Pin R17A-1
+Add Pin To Net: Unknown Pin: Pin R17A-2
+Add Pin To Net: Unknown Pin: Pin R17B-1
+Add Pin To Net: Unknown Pin: Pin R17B-2
+Add Pin To Net: Unknown Pin: Pin R18A-1
+Add Pin To Net: Unknown Pin: Pin R18A-2
+Add Pin To Net: Unknown Pin: Pin R18B-1
+Add Pin To Net: Unknown Pin: Pin R18B-2
+Added Pin To Net: NetName=NetR6D_1 Pin=U6B-10
+Added Pin To Net: NetName=NetQ3D_1 Pin=U6B-14
+Change Net Name : Old Net Name=NetD1B_2 New Net Name=PRIMARY_VBATT_2
+Change Net Name : Old Net Name=NetD1D_2 New Net Name=SECONDARY_VBATT_1
+Change Net Name : Old Net Name=NetQ3B_1 New Net Name=PRIMARY_OUT_EN_2
+Change Net Name : Old Net Name=NetQ3D_1 New Net Name=SECONDARY_OUT_EN_1
+Change Net Name : Old Net Name=NetR6B_1 New Net Name=PRIMARY_VBATT_SENSE_2
+Change Net Name : Old Net Name=NetR6D_1 New Net Name=SECONDARY_VBATT_SENSE_1
+Added Member To Class: ClassName=Microcontroller_P Member=Component C1A (C1) *
+Added Member To Class: ClassName=Microcontroller_S Member=Component C2B (C2) *
+Added Member To Class: ClassName=Microcontroller_P Member=Component C3A (C3) *
+Added Member To Class: ClassName=Microcontroller_S Member=Component C4B (C4) *
+Added Member To Class: ClassName=Microcontroller_S Member=Component C5B (C5) *
+Added Member To Class: ClassName=Microcontroller_S Member=Component C6B (C6) *
+Added Member To Class: ClassName=Microcontroller_P Member=Component C7A (C7) *
+Added Member To Class: ClassName=Microcontroller_S Member=Component C8B (C8) *
+Added Member To Class: ClassName=Microcontroller_P Member=Component C9A (C9) *
+Added Member To Class: ClassName=Microcontroller_P Member=Component C10A (C10) *
+Added Member To Class: ClassName=Microcontroller_P Member=Component C11A (C11) *
+Added Member To Class: ClassName=U_Output Stages_S1 Member=Component D1C (D1) CMS06(TE12L,Q,M)
+Added Member To Class: ClassName=U_Output Stages_S2 Member=Component D1D (D1) CMS06(TE12L,Q,M)
+Added Member To Class: ClassName=Microcontroller_S Member=Component D8B (D8) *
+Added Member To Class: ClassName=Microcontroller_P Member=Component IC1A (IC1) RS485 Transceiver
+Added Member To Class: ClassName=Microcontroller_S Member=Component IC1B (IC1) RS485 Transceiver
+Added Member To Class: ClassName=U_Output Stages_S1 Member=Component J1C (J1) BATTERY INPUT
+Added Member To Class: ClassName=U_Output Stages_S2 Member=Component J1D (J1) BATTERY INPUT
+Added Member To Class: ClassName=U_Output Stages_P2 Member=Component J3B (J3) OUT
+Added Member To Class: ClassName=U_Output Stages_S2 Member=Component J3D (J3) OUT
+Added Member To Class: ClassName=Microcontroller_S Member=Component J7B (J7) Serial Debug
+Added Member To Class: ClassName=Microcontroller_P Member=Component J8A (J8) TC2030-IDC Tag Connect Pads
+Added Member To Class: ClassName=Microcontroller_S Member=Component LED1B (LED1) Visual Status Indicator
+Added Member To Class: ClassName=U_Output Stages_S1 Member=Component LED2C (LED2) ON
+Added Member To Class: ClassName=U_Output Stages_S2 Member=Component LED2D (LED2) ON
+Added Member To Class: ClassName=U_Output Stages_S1 Member=Component Q1C (Q1) *
+Added Member To Class: ClassName=U_Output Stages_S2 Member=Component Q1D (Q1) *
+Added Member To Class: ClassName=Microcontroller_P Member=Component Q2A (Q2) FET_N_GSD_DIOGS
+Added Member To Class: ClassName=U_Output Stages_S1 Member=Component Q3C (Q3) BSS138
+Added Member To Class: ClassName=U_Output Stages_S2 Member=Component Q3D (Q3) BSS138
+Added Member To Class: ClassName=Microcontroller_S Member=Component Q4B (Q4) FET_N_GSD_DIOGS
+Added Member To Class: ClassName=Microcontroller_P Member=Component Q5A (Q5) FET_N_GSD_DIOGS
+Added Member To Class: ClassName=U_Output Stages_P1 Member=Component R1A (R1) *
+Added Member To Class: ClassName=U_Output Stages_P2 Member=Component R1B (R1) *
+Added Member To Class: ClassName=U_Output Stages_P2 Member=Component R3B (R3) *
+Added Member To Class: ClassName=U_Output Stages_S2 Member=Component R3D (R3) *
+Added Member To Class: ClassName=U_Output Stages_P1 Member=Component R6A (R6) ERA-3AEB303V
+Added Member To Class: ClassName=U_Output Stages_P2 Member=Component R6B (R6) ERA-3AEB303V
+Added Member To Class: ClassName=U_Output Stages_S1 Member=Component R7C (R7) ERA-3AEB103V
+Added Member To Class: ClassName=U_Output Stages_S2 Member=Component R7D (R7) ERA-3AEB103V
+Add Class Member: Failed to add class member : Component R8A (R8) *
+Add Class Member: Failed to add class member : Component R8B (R8) *
+Add Class Member: Failed to add class member : Component R9A (R9) *
+Add Class Member: Failed to add class member : Component R9B (R9) *
+Added Member To Class: ClassName=U_Output Stages_S1 Member=Component R10C (R10) *
+Added Member To Class: ClassName=U_Output Stages_S2 Member=Component R10D (R10) *
+Added Member To Class: ClassName=Microcontroller_P Member=Component R13A (R13) *
+Added Member To Class: ClassName=Microcontroller_S Member=Component R14B (R14) *
+Added Member To Class: ClassName=Microcontroller_P Member=Component R15A (R15) *
+Add Class Member: Failed to add class member : Component R16A (R16) *
+Add Class Member: Failed to add class member : Component R16B (R16) *
+Add Class Member: Failed to add class member : Component R17A (R17) *
+Add Class Member: Failed to add class member : Component R17B (R17) *
+Add Class Member: Failed to add class member : Component R18A (R18) *
+Add Class Member: Failed to add class member : Component R18B (R18) *
+Added Member To Class: ClassName=U_Output Stages_P2 Member=Component R22B (R22) *
+Added Member To Class: ClassName=U_Output Stages_S2 Member=Component R22D (R22) *
+Added Member To Class: ClassName=Microcontroller_P Member=Component R37A (R37) *
+Added Member To Class: ClassName=Microcontroller_S Member=Component SB1B (SB1) Solder Blob Closed
+Added Member To Class: ClassName=Microcontroller_S Member=Component SB2B (SB2) Solder Blob Closed
+Added Member To Class: ClassName=Microcontroller_S Member=Component SB3B (SB3) Solder Blob Closed
+Added Member To Class: ClassName=Microcontroller_S Member=Component SB4B (SB4) Solder Blob Closed
+Added Member To Class: ClassName=Microcontroller_S Member=Component SW1B (SW1) Boot
+Added Member To Class: ClassName=Microcontroller_S Member=Component SW2B (SW2) RESET
+Added Member To Class: ClassName=Microcontroller_S Member=Component TP1B (TP1) GND
+Added Member To Class: ClassName=Microcontroller_P Member=Component TP2A (TP2) GND
+Added Member To Class: ClassName=Microcontroller_P Member=Component TP3A (TP3) GND
+Added Member To Class: ClassName=Microcontroller_S Member=Component TP4B (TP4) TMS
+Added Member To Class: ClassName=Microcontroller_S Member=Component TP5B (TP5) TMS
+Added Member To Class: ClassName=Microcontroller_S Member=Component TP6B (TP6) TMS
+Added Member To Class: ClassName=Microcontroller_P Member=Component TP7A (TP7) TMS
+Added Member To Class: ClassName=Microcontroller_P Member=Component TP8A (TP8) TMS
+Added Member To Class: ClassName=Microcontroller_P Member=Component TP9A (TP9) TMS
+Added Member To Class: ClassName=Microcontroller_P Member=Component TP10A (TP10) TMS
+Added Member To Class: ClassName=Microcontroller_P Member=Component TP11A (TP11) TMS
+Added Member To Class: ClassName=Microcontroller_S Member=Component U1B (U1) Power On Reset
+Added Member To Class: ClassName=Microcontroller_S Member=Component U2B (U2) MIC5200-3.3YS
+Added Member To Class: ClassName=Microcontroller_S Member=Component U6B (U6) Microcontroller
+Added Member To Class: ClassName=Primary Power Domain Member=Wire NetD1B_1
+Added Member To Class: ClassName=Secondary Power Domain Member=Wire NetD1D_1
+Added Member To Class: ClassName=Primary Power Domain Member=Wire NetJ3A_1
+Added Member To Class: ClassName=Primary Power Domain Member=Wire NetJ3B_1
+Added Member To Class: ClassName=Primary Power Domain Member=Wire NetLED2B_2
+Added Member To Class: ClassName=Secondary Power Domain Member=Wire NetLED2D_2
+Added Member To Class: ClassName=Secondary Power Domain Member=Wire NetQ1C_1
+Added Member To Class: ClassName=Secondary Power Domain Member=Wire NetQ1D_1
+Added Member To Class: ClassName=Secondary Power Domain Member=Wire NetQ3C_3
+Added Member To Class: ClassName=Secondary Power Domain Member=Wire NetQ3D_3
+Added Member To Class: ClassName=Primary Power Domain Member=Wire PRIMARY_OUT_EN_2
+Added Member To Class: ClassName=Primary Power Domain Member=Wire PRIMARY_VBATT_2
+Added Member To Class: ClassName=Primary Power Domain Member=Wire PRIMARY_VBATT_SENSE_2
+Added Member To Class: ClassName=Secondary Power Domain Member=Wire SECONDARY_OUT_EN_1
+Added Member To Class: ClassName=Secondary Power Domain Member=Wire SECONDARY_VBATT_1
+Added Member To Class: ClassName=Secondary Power Domain Member=Wire SECONDARY_VBATT_SENSE_1
